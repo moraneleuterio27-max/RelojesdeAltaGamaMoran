@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El Profesor | Relojes Suizos de Alta Gama</title>
+
+  <!-- Fuente elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family:'Poppins', sans-serif;
+      background:#381ac0;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* Fondo animado */
+    body::before{
+      content:"";
+      position:fixed;
+      width:100%;
+      height:100%;
+      background:
+      radial-gradient(circle at top left,#c9a22733,transparent 30%),
+      radial-gradient(circle at bottom right,#ffffff11,transparent 25%);
+      z-index:-1;
+    }
+
+    header{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      position:relative;
+      perspective:1200px;
+    }
+
+    .hero{
+      transform-style:preserve-3d;
+      animation:float 6s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%{
+        transform:rotateY(-8deg) rotateX(5deg);
+      }
+      50%{
+        transform:rotateY(8deg) rotateX(-5deg);
+      }
+      100%{
+        transform:rotateY(-8deg) rotateX(5deg);
+      }
+    }
+
+    .hero h1{
+      font-size:4rem;
+      font-family:'Playfair Display', serif;
+      color:#d4af37;
+      text-shadow:
+      0 0 10px #d4af37,
+      0 0 20px #d4af37;
+      margin-bottom:20px;
+    }
+
+    .hero p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+      color:#ddd;
+      line-height:1.8;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:35px;
+      padding:15px 35px;
+      background:linear-gradient(45deg,#d4af37,#f5d76e);
+      color:#000;
+      text-decoration:none;
+      border-radius:50px;
+      font-weight:600;
+      transition:0.4s;
+      box-shadow:0 0 20px #d4af37aa;
+    }
+
+    .btn:hover{
+      transform:translateY(-5px) scale(1.05);
+      box-shadow:0 0 35px #d4af37;
+    }
+
+    /* Sección relojes */
+    .section{
+      padding:100px 10%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:2.5rem;
+      margin-bottom:60px;
+      color:#d4af37;
+      font-family:'Playfair Display', serif;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:40px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter:blur(10px);
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.5s;
+      transform-style:preserve-3d;
+    }
+
+    .card:hover{
+      transform:rotateY(10deg) translateY(-10px);
+      box-shadow:0 20px 40px rgba(212,175,55,0.3);
+    }
+
+    .card img{
+      width:100%;
+      height:300px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+    }
+
+    .card-content h3{
+      color:#d4af37;
+      margin-bottom:15px;
+      font-size:1.5rem;
+    }
+
+    .card-content p{
+      color:#ccc;
+      line-height:1.7;
+      margin-bottom:20px;
+    }
+
+    .price{
+      font-size:1.3rem;
+      color:white;
+      font-weight:bold;
+    }
+
+    /* Sección lujo */
+    .luxury{
+      background:linear-gradient(to right,#111,#1d1d1d);
+      text-align:center;
+      padding:100px 10%;
+    }
+
+    .luxury h2{
+      font-size:3rem;
+      color:#d4af37;
+      margin-bottom:20px;
+      font-family:'Playfair Display', serif;
+    }
+
+    .luxury p{
+      max-width:850px;
+      margin:auto;
+      line-height:2;
+      color:#ddd;
+      font-size:1.1rem;
+    }
+
+    footer{
+      padding:40px;
+      text-align:center;
+      background:#000;
+      border-top:1px solid #222;
+    }
+
+    footer h3{
+      color:#d4af37;
+      margin-bottom:10px;
+    }
+
+    footer p{
+      color:#999;
+    }
+
+    /* Responsive */
+    @media(max-width:768px){
+
+      .hero h1{
+        font-size:2.5rem;
+      }
+
+      .hero p{
+        font-size:1rem;
+      }
+
+      .title{
+        font-size:2rem;
+      }
+
+      .luxury h2{
+        font-size:2rem;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <CEnter><img src="LOGO RELOJERIA.jpeg" width="250" height="250"></CEnter>
+  <!-- HERO -->
+  <header>
+    <div class="hero">
+      <h1>EL PROFESOR MORAN</h1>
+      <p>
+        Exclusividad, elegancia y precisión suiza en cada segundo.
+        Descubre la colección premium de relojes de alta gama más sofisticada de Honduras.
+      </p>
+
+      <a href="#coleccion" class="btn">
+        Ver Colección
+      </a>
+    </div>
+  </header>
+
+  <!-- COLECCIÓN -->
+  <section class="section" id="coleccion">
+
+    <h2 class="title">Colección Suiza Premium</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=1200&auto=format&fit=crop" alt="Reloj Suizo">
+
+        <div class="card-content">
+          <h3> Omega Prestige</h3>
+
+          <p>
+            Diseño elegante en oro premium con mecanismo automático de precisión suiza.
+          </p>
+
+          <div class="price">$18,500</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?q=80&w=1200&auto=format&fit=crop" alt="Reloj de lujo">
+
+        <div class="card-content">
+          <h3>Rolex Royal Gold</h3>
+
+          <p>
+            Estilo moderno y deportivo para caballeros con gusto refinado y sofisticado.
+          </p>
+
+          <div class="price">$12,900</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?q=80&w=1200&auto=format&fit=crop" alt="Reloj exclusivo">
+
+        <div class="card-content">
+          <h3>Patek Philippe Elite</h3>
+
+          <p>
+            Una obra maestra artesanal diseñada para quienes viven el verdadero lujo.
+          </p>
+
+          <div class="price">$32,000</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LUJO -->
+  <section class="luxury">
+
+    <h2>Elegancia que Trasciende el Tiempo</h2>
+
+    <p>
+      En EL PROFESOR ofrecemos relojes suizos de alta gama con estándares internacionales de calidad,
+      exclusividad y prestigio. Cada pieza representa precisión, poder y distinción para quienes desean destacar.
+    </p>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h3>EL PROFESOR</h3>
+
+    <p>
+      Relojes Suizos de Alta Gama • El Progreso, Yoro, Honduras
+    </p>
+
+  </footer>
+
+</body>
+</html>
